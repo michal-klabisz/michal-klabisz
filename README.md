@@ -1,6 +1,6 @@
 ## Certifications
-<a href="https://www.credly.com/badges/308198c7-0b08-4768-b54e-15362f9cbcb8/public_url"><img src="./assets/agentic-engineer.png"
-       alt="Credly Certification Badge"
+<a href="https://www.credly.com/badges/308198c7-0b08-4768-b54e-15362f9cbcb8/public_url"><img src="./agentic-engineer.png"
+       alt="Proxify Agentic Engineer Certification Badge"
        width="150" /></a>
 
 <!--
