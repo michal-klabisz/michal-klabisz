@@ -1,5 +1,7 @@
 ## Certifications
-<div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="308198c7-0b08-4768-b54e-15362f9cbcb8" data-share-badge-host="https://www.credly.com"></div><script type="text/javascript" async src="//cdn.credly.com/assets/utilities/embed.js"></script>
+<a href="https://www.credly.com/badges/308198c7-0b08-4768-b54e-15362f9cbcb8/public_url"><img src="./assets/agentic-engineer.png"
+       alt="Credly Certification Badge"
+       width="150" /></a>
 
 <!--
 **michal-klabisz/michal-klabisz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
